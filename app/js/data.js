@@ -10,7 +10,7 @@ export const headline = [
   { label: 'Median household income', value: '$80,610', note: 'Census Bureau, 2024 — up 1.3% on the year in real terms' },
   { label: 'Unemployment rate', value: '4.1%', note: 'BLS, December 2024 — 7.0 million people out of work and looking' },
   { label: 'Life expectancy', value: '78.5 years', note: 'CDC, 2023 — back above its pre-pandemic level' },
-  { label: 'Land area', value: '9.83 million km²', note: 'Third-largest country on Earth, spanning six time zones' },
+  { label: 'Land area', value: '9.83M km²', note: '9.83 million square kilometres — third-largest country on Earth, spanning six time zones' },
 ];
 
 // Resident population, millions. Census decennial counts to 2020, then estimates.
