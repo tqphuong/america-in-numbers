@@ -37,7 +37,7 @@ function handIn() {
   }
   writeFileSync(join(outDir, 'dossier.json'), buildDossier(outDir, caps));
   const shots = existsSync(join(outDir, 'screenshots')) ? readdirSync(join(outDir, 'screenshots')).length : 0;
-  console.log(`america-in-numbers: handed in the site and ${shots} screenshots with dossier.json`);
+  console.log(`america-in-numbers: handed in the site (${shots} screenshots) with dossier.json`);
 }
 
 try {
